@@ -10,6 +10,7 @@
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0643-maximum-average-subarray-i](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0643-maximum-average-subarray-i) |
@@ -21,6 +22,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0567-permutation-in-string](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0567-permutation-in-string) |
@@ -38,4 +40,8 @@
 |  |
 | ------- |
 | [0567-permutation-in-string](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0567-permutation-in-string) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
