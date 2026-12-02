@@ -5,6 +5,7 @@
 ## String
 |  |
 | ------- |
+| [0567-permutation-in-string](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0567-permutation-in-string) |
 | [2243-check-if-all-as-appears-before-all-bs](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/2243-check-if-all-as-appears-before-all-bs) |
 ## Array
 |  |
@@ -15,12 +16,14 @@
 ## Sliding Window
 |  |
 | ------- |
+| [0567-permutation-in-string](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0567-permutation-in-string) |
 | [0643-maximum-average-subarray-i](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0643-maximum-average-subarray-i) |
 ## Two Pointers
 |  |
 | ------- |
 | [0015-3sum](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0567-permutation-in-string](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0567-permutation-in-string) |
 ## Sorting
 |  |
 | ------- |
@@ -31,4 +34,8 @@
 | [0595-big-countries](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0595-big-countries) |
 | [1509-replace-employee-id-with-the-unique-identifier](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/1509-replace-employee-id-with-the-unique-identifier) |
 | [1827-invalid-tweets](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/1827-invalid-tweets) |
+## Hash Table
+|  |
+| ------- |
+| [0567-permutation-in-string](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0567-permutation-in-string) |
 <!---LeetCode Topics End-->
