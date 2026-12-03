@@ -5,6 +5,7 @@
 ## String
 |  |
 | ------- |
+| [0424-longest-repeating-character-replacement](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0424-longest-repeating-character-replacement) |
 | [0567-permutation-in-string](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0567-permutation-in-string) |
 | [2243-check-if-all-as-appears-before-all-bs](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/2243-check-if-all-as-appears-before-all-bs) |
 ## Array
@@ -17,6 +18,7 @@
 ## Sliding Window
 |  |
 | ------- |
+| [0424-longest-repeating-character-replacement](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0424-longest-repeating-character-replacement) |
 | [0567-permutation-in-string](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0567-permutation-in-string) |
 | [0643-maximum-average-subarray-i](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0643-maximum-average-subarray-i) |
 ## Two Pointers
@@ -41,6 +43,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0424-longest-repeating-character-replacement](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0424-longest-repeating-character-replacement) |
 | [0567-permutation-in-string](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0567-permutation-in-string) |
 ## Greedy
 |  |
