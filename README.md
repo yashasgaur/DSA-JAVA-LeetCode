@@ -16,6 +16,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0643-maximum-average-subarray-i](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0643-maximum-average-subarray-i) |
+| [0940-fruit-into-baskets](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0940-fruit-into-baskets) |
 | [1019-squares-of-a-sorted-array](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/1019-squares-of-a-sorted-array) |
 ## Sliding Window
 |  |
@@ -23,6 +24,7 @@
 | [0424-longest-repeating-character-replacement](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0424-longest-repeating-character-replacement) |
 | [0567-permutation-in-string](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0567-permutation-in-string) |
 | [0643-maximum-average-subarray-i](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0643-maximum-average-subarray-i) |
+| [0940-fruit-into-baskets](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0940-fruit-into-baskets) |
 ## Two Pointers
 |  |
 | ------- |
@@ -52,6 +54,7 @@
 | ------- |
 | [0424-longest-repeating-character-replacement](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0424-longest-repeating-character-replacement) |
 | [0567-permutation-in-string](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0567-permutation-in-string) |
+| [0940-fruit-into-baskets](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0940-fruit-into-baskets) |
 ## Greedy
 |  |
 | ------- |
