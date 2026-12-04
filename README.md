@@ -8,6 +8,7 @@
 | [0424-longest-repeating-character-replacement](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0424-longest-repeating-character-replacement) |
 | [0567-permutation-in-string](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0567-permutation-in-string) |
 | [2243-check-if-all-as-appears-before-all-bs](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/2243-check-if-all-as-appears-before-all-bs) |
+| [4264-first-matching-character-from-both-ends](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/4264-first-matching-character-from-both-ends) |
 ## Array
 |  |
 | ------- |
@@ -34,6 +35,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0567-permutation-in-string](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0567-permutation-in-string) |
 | [1019-squares-of-a-sorted-array](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/1019-squares-of-a-sorted-array) |
+| [4264-first-matching-character-from-both-ends](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/4264-first-matching-character-from-both-ends) |
 ## Sorting
 |  |
 | ------- |
