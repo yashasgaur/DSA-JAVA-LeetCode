@@ -6,16 +6,14 @@ class Solution {
         while(left < right){
             int sum = numbers[left] + numbers[right];
 
-            if(sum == target) 
-                return new int[] {left + 1, right + 1};
-
-            if(sum < target){
-                left ++;
-            }
-            else{
+            if(sum > target){
                 right--;
             }
+            else if(sum < target){
+                left++;
+            }
+            else return new int[] {left + 1, right + 1};
         }
-        return new int[] {0};
+        return new int[] {-1, -1};
     }
 }
