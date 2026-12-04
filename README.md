@@ -46,6 +46,7 @@
 | ------- |
 | [0176-second-highest-salary](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0176-second-highest-salary) |
 | [0178-rank-scores](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0178-rank-scores) |
+| [0180-consecutive-numbers](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0180-consecutive-numbers) |
 | [0182-duplicate-emails](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0182-duplicate-emails) |
 | [0595-big-countries](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0595-big-countries) |
 | [1153-product-sales-analysis-i](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/1153-product-sales-analysis-i) |
