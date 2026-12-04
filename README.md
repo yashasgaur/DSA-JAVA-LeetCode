@@ -15,6 +15,7 @@
 | [0015-3sum](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0643-maximum-average-subarray-i](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0643-maximum-average-subarray-i) |
+| [1019-squares-of-a-sorted-array](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/1019-squares-of-a-sorted-array) |
 ## Sliding Window
 |  |
 | ------- |
@@ -28,10 +29,12 @@
 | [0015-3sum](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0567-permutation-in-string](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0567-permutation-in-string) |
+| [1019-squares-of-a-sorted-array](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/1019-squares-of-a-sorted-array) |
 ## Sorting
 |  |
 | ------- |
 | [0015-3sum](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0015-3sum) |
+| [1019-squares-of-a-sorted-array](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/1019-squares-of-a-sorted-array) |
 ## Database
 |  |
 | ------- |
