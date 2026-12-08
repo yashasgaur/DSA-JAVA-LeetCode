@@ -18,6 +18,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0209-minimum-size-subarray-sum) |
+| [0283-move-zeroes](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0283-move-zeroes) |
 | [0643-maximum-average-subarray-i](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0643-maximum-average-subarray-i) |
 | [0940-fruit-into-baskets](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0940-fruit-into-baskets) |
 | [1019-squares-of-a-sorted-array](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/1019-squares-of-a-sorted-array) |
@@ -37,6 +38,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0125-valid-palindrome](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0283-move-zeroes](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0283-move-zeroes) |
 | [0567-permutation-in-string](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0567-permutation-in-string) |
 | [1019-squares-of-a-sorted-array](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/1019-squares-of-a-sorted-array) |
 | [4264-first-matching-character-from-both-ends](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/4264-first-matching-character-from-both-ends) |
