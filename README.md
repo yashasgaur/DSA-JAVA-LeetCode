@@ -37,6 +37,7 @@
 | [0015-3sum](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0125-valid-palindrome](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0125-valid-palindrome) |
+| [0141-linked-list-cycle](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0141-linked-list-cycle) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0283-move-zeroes) |
 | [0567-permutation-in-string](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0567-permutation-in-string) |
@@ -62,6 +63,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0141-linked-list-cycle](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0141-linked-list-cycle) |
 | [0424-longest-repeating-character-replacement](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0424-longest-repeating-character-replacement) |
 | [0567-permutation-in-string](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0567-permutation-in-string) |
 | [0940-fruit-into-baskets](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0940-fruit-into-baskets) |
@@ -81,9 +83,14 @@
 ## Linked List
 |  |
 | ------- |
+| [0141-linked-list-cycle](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0141-linked-list-cycle) |
 | [0206-reverse-linked-list](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0206-reverse-linked-list) |
 ## Recursion
 |  |
 | ------- |
 | [0206-reverse-linked-list](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0206-reverse-linked-list) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0141-linked-list-cycle](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0141-linked-list-cycle) |
 <!---LeetCode Topics End-->
