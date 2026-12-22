@@ -39,6 +39,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0125-valid-palindrome](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0142-linked-list-cycle-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0283-move-zeroes) |
 | [0567-permutation-in-string](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0567-permutation-in-string) |
@@ -66,6 +67,7 @@
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0142-linked-list-cycle-ii) |
 | [0424-longest-repeating-character-replacement](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0424-longest-repeating-character-replacement) |
 | [0567-permutation-in-string](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0567-permutation-in-string) |
 | [0940-fruit-into-baskets](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0940-fruit-into-baskets) |
@@ -88,6 +90,7 @@
 | [0019-remove-nth-node-from-end-of-list](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0021-merge-two-sorted-lists](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0021-merge-two-sorted-lists) |
 | [0141-linked-list-cycle](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0142-linked-list-cycle-ii) |
 | [0206-reverse-linked-list](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0206-reverse-linked-list) |
 | [0908-middle-of-the-linked-list](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0908-middle-of-the-linked-list) |
 ## Recursion
@@ -99,4 +102,5 @@
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0142-linked-list-cycle-ii) |
 <!---LeetCode Topics End-->
