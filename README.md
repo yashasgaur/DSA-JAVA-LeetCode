@@ -10,6 +10,7 @@
 | [0567-permutation-in-string](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0567-permutation-in-string) |
 | [2243-check-if-all-as-appears-before-all-bs](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/2243-check-if-all-as-appears-before-all-bs) |
 | [4264-first-matching-character-from-both-ends](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/4264-first-matching-character-from-both-ends) |
+| [4275-traffic-signal-color](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/4275-traffic-signal-color) |
 ## Array
 |  |
 | ------- |
@@ -103,4 +104,12 @@
 | ------- |
 | [0141-linked-list-cycle](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0142-linked-list-cycle-ii) |
+## Math
+|  |
+| ------- |
+| [4275-traffic-signal-color](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/4275-traffic-signal-color) |
+## Simulation
+|  |
+| ------- |
+| [4275-traffic-signal-color](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/4275-traffic-signal-color) |
 <!---LeetCode Topics End-->
