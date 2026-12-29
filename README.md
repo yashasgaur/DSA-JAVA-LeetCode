@@ -5,6 +5,7 @@
 ## String
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0125-valid-palindrome) |
 | [0424-longest-repeating-character-replacement](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0424-longest-repeating-character-replacement) |
 | [0567-permutation-in-string](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0567-permutation-in-string) |
@@ -112,4 +113,12 @@
 |  |
 | ------- |
 | [4275-traffic-signal-color](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/4275-traffic-signal-color) |
+## Stack
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0020-valid-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/yashasgaur/DSA-JAVA-LeetCode/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
